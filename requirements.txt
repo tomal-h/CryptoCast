@@ -1,1 +1,1 @@
-streamlit pandas numpy xgboost plotly kaggle
+streamlit pandas numpy xgboost plotly kaggle scikit-learn
