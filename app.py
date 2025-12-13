@@ -48,8 +48,8 @@ st.markdown("""
 # ==========================================
 # 2. AUTOMATED DATA LOADING (KAGGLE API)
 # ==========================================
-# TODO: REPLACE THIS WITH THE EXACT DATASET SLUG FROM THE KAGGLE URL
-# Example: "sudalairajkumar/cryptocurrencypricehistory"
+
+
 DATASET_SLUG = "isaaclopgu/cryptocurrency-historical-prices-top-100-2025" 
 CSV_FILENAME = "Crypto_historical_data.csv"
 
@@ -87,7 +87,7 @@ def load_data():
             return df
         return None
     
-    
+
 @st.cache_data
 def get_top_coins(df, n=10):
     """
