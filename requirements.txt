@@ -5,3 +5,5 @@ xgboost
 plotly 
 kaggle 
 scikit-learn
+yfinance
+google-generativeai
